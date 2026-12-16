@@ -1,6 +1,6 @@
 # Liwen He · Academic Website
 
-A compact bilingual academic homepage with 23 research projects, project keywords, and interactive research interests.
+A compact bilingual academic homepage with 22 research projects, project keywords, and interactive research interests.
 
 Website: https://liwenhe-meow.github.io/Liwen_He.github.io/
 
@@ -15,7 +15,7 @@ The `.nojekyll` file serves these static files directly. No build tools, databas
 - English: https://liwenhe-meow.github.io/Liwen_He.github.io/?lang=en
 - 中文: https://liwenhe-meow.github.io/Liwen_He.github.io/?lang=zh
 
-The language switcher remembers the last selection. Research interests highlight related projects without hiding other work.
+The language switcher remembers the last selection. Research interests highlight matching projects and move them to the top, preserving publication order within each group. Clear the selection to restore the original order. The controls stay at the top while scrolling.
 
 ## Maintenance / 维护
 
