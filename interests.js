@@ -27,8 +27,8 @@
     }
     const chinese = document.documentElement.lang === 'zh-CN';
     status.textContent = selected.size
-      ? (chinese ? `${related.length} / ${projects.length} 个项目已高亮并置顶` : `${related.length} of ${projects.length} projects highlighted and shown first`)
-      : (chinese ? '点击方向，相关项目高亮并置顶 · 可多选' : 'Select areas to highlight and bring related projects to the top');
+      ? (chinese ? `${related.length} 项匹配` : `${related.length} ${related.length === 1 ? 'match' : 'matches'}`)
+      : '';
     clear.hidden = selected.size === 0;
   }
   function showResults() {
