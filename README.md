@@ -1,6 +1,6 @@
 # Liwen He · Academic Website
 
-A compact bilingual academic homepage with 22 research projects, project keywords, and interactive research interests.
+A compact bilingual academic homepage with news, 23 research projects, project keywords, and interactive research interests.
 
 Website: https://liwenhe-meow.github.io/Liwen_He.github.io/
 
@@ -19,7 +19,7 @@ The language switcher remembers the last selection. Research interests highlight
 
 ## Maintenance / 维护
 
-The editable source is maintained separately. Edit `content.json`, run `python3 build.py`, then replace this repository’s website files with the regenerated `dist/` contents. Updates committed to `main` are published by GitHub Pages automatically once Pages is enabled.
+The editable source is maintained separately. Edit the `news` or `projects` list in `content.json`, run `python3 build.py`, then replace this repository’s website files with the regenerated `dist/` contents. Updates committed to `main` are published by GitHub Pages automatically once Pages is enabled.
 
 修改独立维护的源码中的 `content.json` 后，运行 `python3 build.py`，再把生成的 `dist/` 内文件同步到此仓库。修改头像或项目图片时，同步更新 `assets/`。
 
